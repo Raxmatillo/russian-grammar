@@ -11,3 +11,5 @@
 .cards .lab-card{display:block;width:100%;text-align:left;padding:26px;border:1px solid #e2e8f0;border-radius:24px;background:white;box-shadow:0 8px 24px #24345b09;transition:transform .18s,box-shadow .18s,border-color .18s;font-weight:400}.cards .lab-card p{min-height:0;margin-bottom:0}.cards .lab-card:hover{transform:translateY(-4px);border-color:#5146dc;box-shadow:0 12px 28px #5146dc20;filter:none}.cards .lab-card:focus-visible{outline:3px solid #5146dc;outline-offset:3px}
 
 .not-found{max-width:680px;text-align:center;padding-top:70px}.not-found .panel{padding:48px 24px}.error-code{font-size:clamp(70px,15vw,140px);font-weight:850;line-height:1;color:#5146dc}.not-found p{margin:16px 0 28px}
+
+html[data-theme=dark] .platform-credit{background:#1f2937;color:#e5e7eb}html[data-theme=dark] .platform-credit a{color:#a5b4fc}html[data-theme=dark] .cards .lab-card{background:#1f2937;border-color:#475569;color:#e5e7eb}html[data-theme=dark] p{color:#aab8ce}html[data-theme=dark] .hero p,html[data-theme=dark] .syntax-banner p{color:#e0e7ff}
